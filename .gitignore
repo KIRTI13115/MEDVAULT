@@ -1,9 +1,16 @@
 .env 
-node_modules
+node_modules/
 venv/
-backend/venv
+backend/venv/
 
 __pycache__/
 *.pyc
+*.pyo
+
+
+uploads/
+dist/
+build/
+.DS_Store
 
 
