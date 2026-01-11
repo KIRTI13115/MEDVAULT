@@ -1,16 +1,23 @@
-.env 
+# Environment variables
+.env
+
+# Node
 node_modules/
+
+# Python virtual environments
 venv/
-backend/venv/
+*/venv/
 
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
-
-uploads/
+# Build outputs
 dist/
 build/
+
+# Uploaded files
+uploads/
+
+# OS files
 .DS_Store
-
-
